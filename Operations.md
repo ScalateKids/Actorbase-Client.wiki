@@ -19,12 +19,14 @@ Every operations that accepts parameters like the collection name or the key of 
 ### Exit from CLI
 
 **Description**: every user can exit from the actorbase CLI using this procedure. 
+
 **How to**: type `exit` on the CLI
 
 ### Help - generic help
 
 **Description**: this feature allows the user to ask for help.
 The CLI will answer with a list of all the possible operations alongside their right syntax. 
+
 **How to**:
 
 * Type `help`
@@ -34,6 +36,7 @@ The CLI will answer with a list of all the possible operations alongside their r
 
 **Description**: this feature allows the user to ask for help for a specific command.
 The CLI will answer with a message explaining how to use that command and which parameters it needs. 
+
 **How to**:
 
 * Type `help <command name>`

@@ -199,18 +199,99 @@ To remove items from collections that you are contributor on see contributor ope
 
 * If the collection the user typed does not exist in the server or if the user does not have permission to remove items from
 
-### Find item
-
-**Description**: this feature allows the user to search for particular items in the database. There are different types of search based on the parameters typed.
-
-#### 
+### Search items in one or more collections
 
 **Description**: 
+Description: this feature lets the user search for an item in one or more collectionsG ; the user must have the permission to read these collections.
 
 **How to**:
 
-* Type ``
+* Type `find “<key>” from “<collection name 1>”, “<collection name 2>”, ... , “<collection name N>”`
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* 
+* If at least one of the collectionsG does not exist on the server or if the user has not read permission on some
+of the collections.
+
+### Search items in the entire database
+
+**Description**: this feature lets the user search for an item in the entire database visible to him.
+
+**How to**:
+
+* Type `find “<key>”`
+
+### Search for all the items of one or more collections
+
+**Description**: this feature lets the user retrieve all the items contained in one or more collections.
+
+**How to**:
+
+* Type `find from “<collection name 1>”, “<collection name 2>”, ... , “<collection name N>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If at least one of the collectionG does not exist on the server or if the user doesn’t have access to it
+
+### Get all database items grouped by collection
+
+**Description**: this feature lets the user to retrieve all the items contained in the section of the database that is visible to him grouped by collection.
+
+This operation could be expensive.
+
+**How to**:
+
+* Type `find`
+
+### Change password
+
+**Description**: this feature allows the user to change his password.
+
+This operation could be expensive.
+
+**How to**:
+
+* Type `changePassword`
+* Type `“<old password>”`
+* Type `“<new password>”`
+* Type `“<repeat new password>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the old password typed was wrong
+* If the new password typed doesn’t follow the rules explained here
+* If the repeated new password is no the same as the new password typed before.
+
+## Administrator user operations
+
+### Add user
+
+**Description**: this feature allows the administrator to add a new user to the database with a default password
+
+**How to**: 
+
+* Type `addUser “<username>”`
+
+### Remove user
+
+**Description**: this feature allows the administrator to remove an user from the database.
+
+**How to**: 
+
+* Type `removeUser “<username>”`
+
+### Reset password
+
+**Description**: this feature allows the administrator to change the password of an user to the one that was set by default.
+
+**How to**: 
+
+* Type `resetPassword “<username>”`
+
+### List users
+
+**Description**: this feature allows the administrator to get a list of all the users registrated in actor base.
+
+**How to**: 
+
+* Type `listUsers`

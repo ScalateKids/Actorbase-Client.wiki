@@ -106,8 +106,11 @@ The CLI will answer with a message explaining how to use that command and which 
 ### Export one or more collections to file
 
 **Description**: this feature allows the user to export one or more collections he has access to.
+
 The filename the user insert can be a relative or absolute path; if the path is not present, it will be created.
-The collection list can contain zero or more collections’ name, if empty it will export all the collectionsG the user has access to (possibly resulting in an expensive operation).
+
+The collection list can contain zero or more collections’ name, if empty it will export all the collections the user has access to (possibly resulting in an expensive operation).
+
 To export collections that you are contributor on see contributor operations.
 
 **How to**:
@@ -165,43 +168,42 @@ To insert in a collections that you are contributor on see contributor operation
 
 * If the collection the user wants to insert the item in a collectionG in which he is a contributor with no write permissions
 
-### 
+### Import from file
 
-**Description**: 
-
-**How to**:
-
-* Type ``
-
-**Possible errors**: the CLI will answer with self explanatory error messages
-
-* 
-
-### 
-
-**Description**: 
+**Description**: this feature allows the user to insert a list of collectionsG and items from a file. The file has to be formatted as specified in (see JSON format)
 
 **How to**:
 
-* Type ``
+* Type `import “<path/to/filename>”`
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* 
+* If the file is not a JSON file
+* If the file is not formatted as specified in JSON format
+* If the file specified the creation of collection that the user can not create (see create collection)
+* If the file specified the insertion of items that the user can not insert
 
-### 
+### Remove item
 
-**Description**: 
+**Description**: this feature allows the user to remove an item from a collection.
+
+`<key>` represents the key of the item the user wants to remove from the collection.
+
+To remove items from collections that you are contributor on see contributor operations.
 
 **How to**:
 
-* Type ``
+* Type `remove “<key>” from “<collection name>”`
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* 
+* If the collection the user typed does not exist in the server or if the user does not have permission to remove items from
 
-### 
+### Find item
+
+**Description**: this feature allows the user to search for particular items in the database. There are different types of search based on the parameters typed.
+
+#### 
 
 **Description**: 
 

@@ -46,3 +46,169 @@ The CLI will answer with a message explaining how to use that command and which 
 
 * If the command name the user typed is not a command of the actor base CLI
 
+### Create a collection
+
+**Description**: this feature allows the user to create a collection into the database.
+
+**How to**:
+
+* Type `createCollection “<collection name>”`
+* The CLI will display a message explaining how to use the command and what parameters it needs
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the collection the user wants to create is already in the server the CLI will answer with a message
+
+### List collections
+
+**Description**: this feature allows the user to see a list of the collections he has permission on.
+
+**How to**:
+
+* Type `listCollection`
+* The CLI will display a list of all the collectionsG the user has permission on
+
+### Delete a collection
+
+**Description**: this feature allows the user to remove a collection and all the items inside it from the database.
+
+**How to**:
+
+* Type `deleteCollection “<collection name>”`
+
+### Add a contributor to a collection
+
+**Description**: this feature allows the user to add a contributor to a collection of his own. The contributor will have the permission to operate on the selected collection depending on the what permissions the user decide to give him.
+
+**How to**: 
+
+* Type `addContributor “<username>” to “<collection name>” <ReadOnly|ReadWrite>`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the collection the user wants to add the contributor to does not exists on the server or it is not a collectionG the user own
+* If the username the user typed does not correspond with a user registered in actor base
+* If the permissions the user typed are not ReadOnly or ReadWrite
+
+### Remove contributor from a collection
+
+**Description**: this feature allows the user to remove a contributor from a collection of his own.
+
+**How to**:
+
+* Type `removeContributor “<username>” from “<collection name>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the collection the user wants to remove the contributor from does not exists on the server or it is not a collection the user owns
+* If the username the user typed does not correspond with a user registered in Actorbase
+
+### Export one or more collections to file
+
+**Description**: this feature allows the user to export one or more collections he has access to.
+The filename the user insert can be a relative or absolute path; if the path is not present, it will be created.
+The collection list can contain zero or more collections’ name, if empty it will export all the collectionsG the user has access to (possibly resulting in an expensive operation).
+To export collections that you are contributor on see contributor operations.
+
+**How to**:
+
+* Type `export “<collection name1>”, “<collection name2>”, ... , to “<filename>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If at least one of the collectionsG ’ name the user inserted does not exist on the server
+* If the filename the user inserted contains a path that is not valid
+
+The produced JSON file follow some rules explained in JSON format.
+
+### Insert item
+
+**Description**:  this feature allows the user to insert an item in a particular collection.
+
+With this command it’s not possible to overwrite an item, to do that see Update item.
+
+The `<key>` is a String representing the key of the item the user wants to insert.
+
+The `<value>` can be anything the user wants to insert and it represent the value of the item itself.
+
+
+If the user wants to insert the item in a non existing collection the server will automatically create that collection.
+To insert in a collection that you are contributor on see contributor operations.
+
+**How to**:
+
+* Type `insert ( “<key>” -> “<value>” ) to “<collection name>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the collection the user wants to insert the item in a collection in which he is a contributor with no write permissions
+* If the user decides to insert an item with an already existing key in that collection and the overwrite option has not been chosen.
+
+### Update item
+
+**Description**: this feature allows the user to insert an item in a particular collection.
+With this command it’s possible to overwrite an item already existing.
+
+The <key> is a String representing the key of the item the user wants to insert.
+
+The <value> can be anything the user wants to insert and it represent the value of the item itself.
+
+If the user wants to insert the item in a non existing collectionG the server will automatically create that collection.
+
+To insert in a collections that you are contributor on see contributor operations.
+
+**How to**:
+
+* Type `update ( “<key>” -> “<value>” ) to “<collection name>”`
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* If the collection the user wants to insert the item in a collectionG in which he is a contributor with no write permissions
+
+### 
+
+**Description**: 
+
+**How to**:
+
+* Type ``
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* 
+
+### 
+
+**Description**: 
+
+**How to**:
+
+* Type ``
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* 
+
+### 
+
+**Description**: 
+
+**How to**:
+
+* Type ``
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* 
+
+### 
+
+**Description**: 
+
+**How to**:
+
+* Type ``
+
+**Possible errors**: the CLI will answer with self explanatory error messages
+
+* 

@@ -22,12 +22,12 @@ The default password of actorbase for users that are just added or after a passw
 
 ## Configuration and running
 
-### Configuration of the actor base CLI
+### Configuration of the actorbase CLI
 
 The actorbase CLI is designed specifically to operate with the actorbase server software.
 To work properly an actorbase server instance must be running (anywhere) and the user must configurate the access point on the configuration file.
 
-### Running the actor base CLI
+### Running the actorbase CLI
 
 To run the Actorbase CLI some requirements needs to be fullfilled before starting it.
 The user has to download and install all the software requirements (see link) and an instance of actorbase server must be running.

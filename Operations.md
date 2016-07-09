@@ -44,7 +44,7 @@ The CLI will answer with a message explaining how to use that command and which 
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If the command name the user typed is not a command of the actor base CLI
+* If the command name the user typed is not a command of the actorbase CLI
 
 ### Create a collection
 
@@ -87,7 +87,7 @@ The CLI will answer with a message explaining how to use that command and which 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
 * If the collection the user wants to add the contributor to does not exists on the server or it is not a collection the user own
-* If the username the user typed does not correspond with a user registered in actor base
+* If the username the user typed does not correspond with a user registered in actorbase
 * If the permissions the user typed are not ReadOnly or ReadWrite
 
 ### Remove contributor from a collection

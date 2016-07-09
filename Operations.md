@@ -2,7 +2,7 @@
 
 If the user is a contributor to a collection the syntax to make every operations that involves selecting one or more collections is a little different. When the user has to insert the name of a collection instead of just typing `<collection name>` the user has to insert `<collection owner username>.<collection name>`.
 This way the user tells actorbase to operate on a collection not of his own.
-This is also to let the user to create a collectionG with the same name of a collectionG of which he has access to but it is not of his own.
+This is also to let the user to create a collection with the same name of a collection of which he has access to but it is not of his own.
 
 # Operations on collections the user own
 
@@ -66,7 +66,7 @@ The CLI will answer with a message explaining how to use that command and which 
 **How to**:
 
 * Type `listCollection`
-* The CLI will display a list of all the collectionsG the user has permission on
+* The CLI will display a list of all the collections the user has permission on
 
 ### Delete a collection
 
@@ -86,7 +86,7 @@ The CLI will answer with a message explaining how to use that command and which 
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If the collection the user wants to add the contributor to does not exists on the server or it is not a collectionG the user own
+* If the collection the user wants to add the contributor to does not exists on the server or it is not a collection the user own
 * If the username the user typed does not correspond with a user registered in actor base
 * If the permissions the user typed are not ReadOnly or ReadWrite
 
@@ -119,7 +119,7 @@ To export collections that you are contributor on see contributor operations.
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If at least one of the collectionsG ’ name the user inserted does not exist on the server
+* If at least one of the collections ’ name the user inserted does not exist on the server
 * If the filename the user inserted contains a path that is not valid
 
 The produced JSON file follow some rules explained in JSON format.
@@ -156,7 +156,7 @@ The <key> is a String representing the key of the item the user wants to insert.
 
 The <value> can be anything the user wants to insert and it represent the value of the item itself.
 
-If the user wants to insert the item in a non existing collectionG the server will automatically create that collection.
+If the user wants to insert the item in a non existing collection the server will automatically create that collection.
 
 To insert in a collections that you are contributor on see contributor operations.
 
@@ -166,11 +166,11 @@ To insert in a collections that you are contributor on see contributor operation
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If the collection the user wants to insert the item in a collectionG in which he is a contributor with no write permissions
+* If the collection the user wants to insert the item in a collection in which he is a contributor with no write permissions
 
 ### Import from file
 
-**Description**: this feature allows the user to insert a list of collectionsG and items from a file. The file has to be formatted as specified in (see JSON format)
+**Description**: this feature allows the user to insert a list of collections and items from a file. The file has to be formatted as specified in (see JSON format)
 
 **How to**:
 
@@ -202,7 +202,7 @@ To remove items from collections that you are contributor on see contributor ope
 ### Search items in one or more collections
 
 **Description**: 
-Description: this feature lets the user search for an item in one or more collectionsG ; the user must have the permission to read these collections.
+Description: this feature lets the user search for an item in one or more collections ; the user must have the permission to read these collections.
 
 **How to**:
 
@@ -210,7 +210,7 @@ Description: this feature lets the user search for an item in one or more collec
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If at least one of the collectionsG does not exist on the server or if the user has not read permission on some
+* If at least one of the collections does not exist on the server or if the user has not read permission on some
 of the collections.
 
 ### Search items in the entire database
@@ -231,7 +231,7 @@ of the collections.
 
 **Possible errors**: the CLI will answer with self explanatory error messages
 
-* If at least one of the collectionG does not exist on the server or if the user doesn’t have access to it
+* If at least one of the collection does not exist on the server or if the user doesn’t have access to it
 
 ### Get all database items grouped by collection
 
@@ -290,7 +290,7 @@ This operation could be expensive.
 
 ### List users
 
-**Description**: this feature allows the administrator to get a list of all the users registrated in actor base.
+**Description**: this feature allows the administrator to get a list of all the users registered in actorbase.
 
 **How to**: 
 
